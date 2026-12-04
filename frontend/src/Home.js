@@ -24,7 +24,7 @@ function Home() {
     <Container darkMode={darkMode}>
       <Header align="center">Jacob Doering-Powell</Header>
       <Content align="center">
-        <a href="https://github.com/jacobdp24">programming</a> |{" "}
+        <a href="https://github.com/jacobdp24">github</a> |{" "}
         <Link to="/resume" state={{ darkMode: darkMode }}>
           resume
         </Link>{" "}

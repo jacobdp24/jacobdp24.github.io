@@ -47,12 +47,9 @@ const Resume = () => {
             </li>
           </a>
         </ul>
-        <p>I can be reached at jacobdoeringpowell(at)gmail(dot)com</p>
         <h3>Interests</h3>
         <p>
-          I love programming, taking my dog to the beach, lifting weights,
-          photography, hiking, traveling, playing basketball. Keeping my life as
-          simple as possible.
+          Keeping my life as simple as possible.
         </p>
         <h3>Education</h3>
         <ul>
@@ -68,7 +65,8 @@ const Resume = () => {
               <a href="https://www.abridge.com">Abridge AI</a>
             </b>{" "}
             Member of Technical Staff @San Francisco. Building scalable
-            de-identification systems to train models that help clinicians.
+            de-identification systems to train and eval models that help
+            clinicians.
           </li>
           <li>
             <b>
