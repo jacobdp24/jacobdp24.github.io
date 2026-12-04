@@ -13,6 +13,8 @@ const photoList = [
   "brandon",
   "grindelwald",
   "best_sunset",
+  "dolomites_cow",
+  "seceda",
 ];
 
 export default photoList;
