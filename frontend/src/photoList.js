@@ -17,6 +17,8 @@ const photoList = [
   "seceda",
   "venice",
   "mason_and_jessi_berlin",
+  "luxemborg_gardens",
+  "skogafoss",
 ];
 
 export default photoList;
