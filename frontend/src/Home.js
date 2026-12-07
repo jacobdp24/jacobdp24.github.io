@@ -41,7 +41,7 @@ function Home() {
                 🌞
               </span>
             </Button>
-            <p>Click emoji to switch to light mode</p>
+            <p>click the emoji</p>
           </>
         ) : (
           <>
@@ -50,7 +50,7 @@ function Home() {
                 🌚
               </span>
             </Button>
-            <p>Click emoji to switch to dark mode</p>
+            <p>click the emoji</p>
           </>
         )}
       </div>

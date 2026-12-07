@@ -135,7 +135,6 @@ const Resume = () => {
                   🌞
                 </span>
               </Button>
-              <p>Click emoji to switch to light mode</p>
             </>
           ) : (
             <>
@@ -144,7 +143,6 @@ const Resume = () => {
                   🌚
                 </span>
               </Button>
-              <p>Click emoji to switch to dark mode</p>
             </>
           )}
         </div>
