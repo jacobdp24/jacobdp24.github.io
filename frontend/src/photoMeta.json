@@ -43,6 +43,10 @@
     "width": 3282,
     "height": 1824
   },
+  "mason_and_jessi_berlin": {
+    "width": 1544,
+    "height": 1024
+  },
   "mrecho": {
     "width": 2318,
     "height": 1536
@@ -62,5 +66,9 @@
   "sunset_cliffs": {
     "width": 2273,
     "height": 1536
+  },
+  "venice": {
+    "width": 1024,
+    "height": 1544
   }
 }
