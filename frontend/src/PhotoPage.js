@@ -7,6 +7,10 @@ import "./photos.css";
 
 const src = (name, size) => `/photos/${name}-${size}.webp`;
 
+// Photos are laid out two per row, in photoList order.
+const rows = [];
+for (let i = 0; i < photoList.length; i += 2) rows.push(photoList.slice(i, i + 2));
+
 const PhotoPage = () => {
   const [darkModeContext, dispatch] = useContext(Context);
   const darkMode =
@@ -59,21 +63,33 @@ const PhotoPage = () => {
       </header>
 
       <div className="photo-grid">
-        {photoList.map((name, i) => {
-          const { width, height } = photoMeta[name] || {};
-          return (
-            <button key={name} onClick={() => setOpen(i)} aria-label={`Open ${name}`}>
-              <img
-                src={src(name, 1200)}
-                width={width}
-                height={height}
-                alt=""
-                loading={i < 2 ? "eager" : "lazy"}
-                decoding="async"
-              />
-            </button>
-          );
-        })}
+        {rows.map((row) => (
+          <div className="photo-row" key={row[0]}>
+            {row.map((name) => {
+              const i = photoList.indexOf(name);
+              const { width = 3, height = 2 } = photoMeta[name] || {};
+              // Growing each photo by its aspect ratio gives both photos in a
+              // row the same height, so portrait and landscape sit side by side.
+              return (
+                <button
+                  key={name}
+                  onClick={() => setOpen(i)}
+                  aria-label={`Open ${name}`}
+                  style={{ flex: `${width / height} 1 0` }}
+                >
+                  <img
+                    src={src(name, 1200)}
+                    width={width}
+                    height={height}
+                    alt=""
+                    loading={i < 2 ? "eager" : "lazy"}
+                    decoding="async"
+                  />
+                </button>
+              );
+            })}
+          </div>
+        ))}
       </div>
 
       {open !== null && (

@@ -15,6 +15,8 @@ const photoList = [
   "best_sunset",
   "dolomites_cow",
   "seceda",
+  "venice",
+  "mason_and_jessi_berlin",
 ];
 
 export default photoList;
